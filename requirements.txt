@@ -1,0 +1,7 @@
+# Runtime dependencies for the AirBnB clone API and Flask web tiers.
+flask
+flask-cors
+flasgger
+sqlalchemy
+mysqlclient
+requests
